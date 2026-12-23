@@ -23,7 +23,7 @@ pipeline {
 
         password(name: 'PASSWORD', defaultValue: 'SECRET', description: 'Enter a password')
     }
-    //This is build
+    //This is build Section
     stages {
         stage('Build') {
             steps {
