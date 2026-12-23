@@ -8,7 +8,7 @@ pipeline {
         COURSE = "jenkins"
     }
     options {
-        timeout(time: 10, unit: 'MINUTE')
+        timeout(time: 10, unit: 'MINUTES')
     }
     stages {
         stage('Build') {
