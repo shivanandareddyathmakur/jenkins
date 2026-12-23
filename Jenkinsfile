@@ -22,8 +22,14 @@ pipeline {
         }
     }
     post {
-        always{
+        always {
             echo 'I will always say hello again'
+        }
+        success {
+            echo 'i will run if success'
+        }
+        failure {
+            echo 'i will run if failure'
         }
     }
 }
