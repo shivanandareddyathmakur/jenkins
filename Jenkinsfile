@@ -1,4 +1,5 @@
 pipeline {
+    //This is pre-build
     agent {
         node{
             label 'AGENT-1'
@@ -22,6 +23,7 @@ pipeline {
 
         password(name: 'PASSWORD', defaultValue: 'SECRET', description: 'Enter a password')
     }
+    //This is build
     stages {
         stage('Build') {
             steps {
@@ -52,6 +54,7 @@ pipeline {
             }
         }
     }
+    //This is post-build
     post {
         always {
             cleanWs()
