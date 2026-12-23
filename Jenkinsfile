@@ -26,9 +26,6 @@ pipeline {
         always {
             cleanWs()
         }
-        always {
-            echo 'I will always say hello again'
-        }
         success {
             echo 'i will run if success'
         }
