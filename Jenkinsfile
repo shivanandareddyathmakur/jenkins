@@ -37,6 +37,7 @@ pipeline {
         }
         stage('Test') {
             steps {
+                echo "hello ${params.PERSON}"
                 echo 'Testing..'
                 echo "Hello ${params.PERSON}"
                 echo "Biography: ${params.BIOGRAPHY}"
