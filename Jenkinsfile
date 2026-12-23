@@ -8,9 +8,7 @@ pipeline {
         stage('Build') {
             steps {
                 echo 'Building..'
-                """
-                    sleep 10
-                """
+                sleep 10
             }
         }
         stage('Test') {
@@ -25,6 +23,9 @@ pipeline {
         }
     }
     post {
+        always {
+            cleanWs()
+        }
         always {
             echo 'I will always say hello again'
         }
