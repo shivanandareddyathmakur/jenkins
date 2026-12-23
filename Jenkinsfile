@@ -4,7 +4,7 @@ pipeline {
             label 'AGENT-1'
         }
     }
-    evvironment {
+    environment {
         COURSE = "jenkins"
     }
     stages {
