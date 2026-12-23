@@ -58,7 +58,7 @@ pipeline {
             //     }
             // }
             when {
-                expression { "$params.DEPLOY" == false }
+                expression { "$params.DEPLOY" == "false" }
             }
             steps {
                 echo "Hello, ${PERSON}, nice to meet you."
