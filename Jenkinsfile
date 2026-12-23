@@ -7,8 +7,11 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                echo 'Building..'
-                sleep 10
+                script {
+                    sh """
+                        echo "Building.."
+                    """
+                } 
             }
         }
         stage('Test') {
