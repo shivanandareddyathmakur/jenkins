@@ -9,7 +9,7 @@ pipeline {
     }
     options {
         timeout(time: 10, unit: 'MINUTES')
-        disableConCurrentBuilds()
+        disableConcurrentBuilds() 
     }
     stages {
         stage('Build') {
